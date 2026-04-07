@@ -8,9 +8,8 @@
  "field_order": [
   "dimension_details_tab",
   "dimension_name",
-  "reference_document",
   "column_break_4",
-  "disabled",
+  "reference_document",
   "field_mapping_section",
   "source_fieldname",
   "column_break_9",
@@ -92,12 +91,6 @@
    "fieldname": "apply_to_all_doctypes",
    "fieldtype": "Check",
    "label": "Apply to All Inventory Documents"
-  },
-  {
-   "default": "0",
-   "fieldname": "disabled",
-   "fieldtype": "Check",
-   "label": "Disabled"
   },
   {
    "fieldname": "target_fieldname",
@@ -188,7 +181,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-07-07 15:51:29.329064",
+ "modified": "2026-04-07 10:46:33.877978",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Inventory Dimension",
